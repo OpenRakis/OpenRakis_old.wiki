@@ -276,7 +276,7 @@ This value is a bitflag (here listed as decimal values [hexadecimal value]) wher
 `224 [0xE0] = Tuono-Tabr before stillsuit mission --> Hidden + Wind-Trap + Prospected`</div>
 
 A sietch wich has been prospected, visited (inventory visible), and wind-trap constructed will have the [Statut] byte : [0x10]+[0x20]+[0x40]=<span style="color:#ff0000">[0x70]</span>  
-The bitflag [0x80/0x40/0x10] are pretty useful ![;)](https://sites.google.com/site/duneeditor/_/rsrc/1336578027833/savegame-editing/wink.gif)  
+The bitflag [0x80/0x40/0x10] are pretty useful !  
 Maybe can we refill spice area by changing the [0x01] and the I column?  
 
 #### <a name="TOC-G:-Spice-field-ID-"></a>G: [Spice field ID]
