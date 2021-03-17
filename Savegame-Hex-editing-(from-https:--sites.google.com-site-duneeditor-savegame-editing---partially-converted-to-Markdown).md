@@ -97,7 +97,7 @@ Ex: [0xF704C0] in the file means [0xC0C0C0C0] => (F7Repeat)(4Time)(ByteC4)
 [0xF764FF] ------------------>[0xFF.......98times.....FF]  
 It's used in the file's frame many times. You 'll have to transcribe all the redundancies of 3+ bytes at the end of your changes before applying them and saving your work for better compatibility, but it's not required most of the time (for little editing). The method is really simple. For few bytes, like [x00000000000000000000], (00 X 10) bytes, you've to write "F70A00" instead of such expression. If you experience too more bytes that can't be counted manually, I advise you to copy/paste the sentence in Notepad++ or an HexEditor to do it for you (look in the status bar).  
 Take care not to interpret a Repeat-F7 byte like a false-negative: [0x....8F720095...] => ...[0x8F]&[0x72]&[0x00]&[0x95]... There's no [0xF7] here.  
-There's little exception[0xF701F7] means [0xF7] to avoid the deflating byte to be proceeded. ![:tongue:](https://sites.google.com/site/duneeditor/_/rsrc/1336578067543/savegame-editing/tongue.gif) And the [0xF70200] that haven't to be converted.  
+There's little exception[0xF701F7] means [0xF7] to avoid the deflating byte to be proceeded. ! And the [0xF70200] that haven't to be converted.  
 
 ### <a name="TOC-SIETCHES-CHEATS"></a>SIETCHES CHEATS
 
