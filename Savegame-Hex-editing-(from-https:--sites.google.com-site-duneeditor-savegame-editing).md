@@ -1,3 +1,4 @@
+# *Partially* converted to Markdown
 <table xmlns="http://www.w3.org/1999/xhtml" class="sites-layout-name-one-column sites-layout-hbox" cellspacing="0">
 
 <tbody>
